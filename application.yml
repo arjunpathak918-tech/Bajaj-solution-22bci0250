@@ -1,0 +1,18 @@
+server:
+port: 0 # no inbound endpoints; random port
+
+
+logging:
+level:
+root: INFO
+org.springframework.web.reactive.function.client.ExchangeFunctions: WARN
+
+
+bfh:
+name: "Mridul Grover"
+regNo: "22BCI0250" # IMPORTANT: set your actual reg no (last two digits select the question)
+email: "mridul.grover2022@vitstudent.ac.in"
+# submissionOverrideUrl: "https://bfhldevapigw.healthrx.co.in/hiring/testWebhook/JAVA" # optional override
+solutions:
+oddPath: "solutions/odd.sql"
+evenPath: "solutions/even.sql"
